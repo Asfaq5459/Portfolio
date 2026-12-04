@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asfaq Ahmed – CSE student & AI/ML researcher</title>
+<meta name="description" content="Portfolio of Asfaq Ahmed, CSE student at AIUB working on machine learning and explainable AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Asfaq Ahmed</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#honors">Honors</a>
+      <a href="#additional-learning">Additional Learning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Switch theme</button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hello in" style="animation-delay:.1s">Hi, I'm</p>
+      <h1 class="in" style="animation-delay:.25s">Asfaq Ahmed</h1>
+      <p class="role in" style="animation-delay:.45s"><span id="typed"></span><span class="caret"></span></p>
+      <p class="lead in" style="animation-delay:.6s">Fourth-year CSE student at AIUB, majoring in Information Systems. I turn real-world problems into machine learning questions, then make the models explain themselves. I'm looking for internships, research positions and graduate opportunities.</p>
+      <div class="cta in" style="animation-delay:.75s">
+        <a class="btn line" href="#research">Read my papers</a>
+        <a class="btn line" href="#projects">See my projects</a>
+        <a class="btn line" href="https://github.com/Asfaq5459">GitHub</a>
+      </div>
+    </div>
+
+    <!-- PUT YOUR PHOTO HERE: save it as photo.jpg in the same folder as this file -->
+    <div class="photo-wrap in" style="animation-delay:.5s">
+      <div class="photo">
+        <span class="initials">AA</span>
+        <img src="photo.jpeg" alt="Asfaq Ahmed" onerror="this.remove()">
+      </div>
+      <div class="badge b2">4 <b>accepted papers</b></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="stats" id="stats">
+    <div><b data-to="4">0</b><span>conference papers accepted</span></div>
+    <div><b data-to="7">0</b><span>projects on GitHub</span></div>
+    <div><b data-to="99.14" data-dec="2" data-suf="%">0</b><span>best accuracy, gesture recognition</span></div>
+    <div><b data-to="2">0</b><span>years tutoring students</span></div>
+  </div>
+</div>
+
+<!-- ===== RESEARCH ===== -->
+<section id="research">
+  <div class="wrap">
+    <h2 class="rv">Research &amp; publications</h2>
+    <p class="sub rv">Machine learning, deep learning and explainable AI on real data.</p>
+
+    
+<article class="pub rv">
+  <h3>Beyond Raw Landmarks: Explainable Geometry-Aware Hybrid Learning for Static Hand Gesture Recognition</h3>
+
+  <div class="meta">
+    <em>IEEE WIECON-ECE 2026</em>
+    <span class="status">Accepted &amp; presented</span>
+    <br>
+    <b>Asfaq Ahmed</b>, Nishat Tasnim, Adib Afsar Khan, Md. Samiul Islam
+  </div>
+
+  <p>
+  Developed a <b>geometry-aware hybrid learning framework</b> for static hand gesture recognition by combining 63 hand landmark coordinates with 19 joint-angle features. Evaluated <b>7 machine learning and deep learning models</b>, with a Random Forest–MLP ensemble achieving <b>99.14% accuracy</b> and <b>99.98% ROC-AUC</b> across 21 gesture classes. Applied <b>SHAP</b> and feature importance for interpretability, and used LOGO-CV to assess generalization to unseen contributors.
+</p>
+
+  <!-- PRESENTATION PHOTO -->
+  <details class="research-proof">
+    <summary>View Presentation Certificate ↗</summary>
+    <div class="proof-content">
+      <img src="certificates\WIECON-ECE 2026 Certificate of presentation.jpg"
+           alt="Research Paper Presentation at WIECON-ECE 2026"
+           onclick="window.open(this.src, '_blank')">
+    </div>
+  </details>
+
+</article>
+
+    <article class="pub rv">
+      <h3>Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models</h3>
+      <div class="meta"><em>ICCIT 2026</em><span class="status">Accepted</span><br><b>Asfaq Ahmed</b>, Md. Musfiqur Rahman, Adib Afsar Khan, Md. Samiul Islam</div>
+      <p>Developed a <b>compact and explainable multi-class cyber-attack detection framework</b> to classify five types of network traffic using seven flow-level features. Evaluated <b>9 machine learning and deep learning models</b>, with XGBoost achieving <b>99.05% accuracy</b> and a <b>99.09% macro F1-score</b>. Used <b>SHAP</b> and feature importance to identify key traffic indicators. </p>
+    </article>
+
+    <article class="pub rv">
+      <h3>Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand–Supply Indicators</h3>
+      <div class="meta"><em>ICCIT 2026</em><span class="status">Accepted</span><br><b>Asfaq Ahmed</b>, Adib Afsar Khan, Md. Musfiqur Rahman, Raiyan Ahnaf, Md. Samiul Islam</div>
+      <p>
+  Developed an <b>explainable machine learning framework</b> to detect national-level load-shedding events in Bangladesh using daily electricity demand, supply, and operational indicators. Compared <b>10 classification models</b>, achieving <b>98.38% accuracy</b> with Random Forest, and applied <b>SHAP</b> to interpret key prediction factors.
+</p>
+    </article>
+
+    <article class="pub rv">
+      <h3>SafeSelect-Water: Risk-Controlled Potability Assessment through Selective Ensembles, Conformal Prediction, and Counterfactual Triage</h3>
+      <div class="meta"><em>ICCIT 2026</em><span class="status">Accepted</span><br>Famid Rabbi, Tasmin Akther Tasu, <b>Asfaq Ahmed</b>, Anika Tahsin, Samia Khan, Tawfiqul Hasan, Sultanul Arifeen Hamim, Jungpil Shin</div>
+      <p>Developed <b>SafeSelect-Water</b>, an explainable ensemble framework for risk-controlled water potability assessment using four machine learning models. Achieved <b>66.92% test accuracy</b> and <b>0.684 ROC-AUC</b>, with selective prediction providing <b>80.77% accuracy</b> on automatically classified samples and conformal prediction maintaining <b>89.94% empirical coverage</b>.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <div class="wrap">
+    <h2 class="rv">Projects</h2>
+    <div class="chips rv" id="chips">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="web">Web</button>
+      <button class="chip" data-f="desktop">Desktop</button>
+      <button class="chip" data-f="graphics">Graphics &amp; design</button>
+    </div>
+
+    <div class="grid" id="grid">
+      <article class="card" data-c="web">
+        <h3>Social Media Management Platform</h3><div class="tag">Ongoing group project</div>
+        <p>Designed the requirements and database, built user registration and the first API setup. Backend, authentication, publishing and analytics are in progress.</p>
+        <div class="stack">Python · SQL Server · HTML · CSS · JavaScript · OAuth 2.0</div>
+        <a href="https://github.com/averagedude05/Social-Media-Manager">View on GitHub</a>
+      </article>
+      <article class="card" data-c="web">
+        <h3>Invoice &amp; Billing System</h3><div class="tag">Personal project</div>
+        <p>Multi-product billing with automatic subtotal, discount, VAT and total. Saves customers and invoices in MySQL and prints English and Arabic invoices.</p>
+        <div class="stack">PHP · MySQL · HTML · CSS · JavaScript</div>
+        <a href="https://github.com/Asfaq5459/Invoice-and-Billing-Management-System-Saudi-Mahra-Mubarak-">View on GitHub</a>
+      </article>
+      <article class="card" data-c="web">
+        <h3>E-Store</h3><div class="tag">Academic project</div>
+        <p>Sign-in, search, filtering, cart, checkout and orders, plus an admin dashboard. AJAX interactions, password hashing and session-based authentication.</p>
+        <div class="stack">PHP · MySQL · JavaScript · HTML/CSS · AJAX</div>
+        <a href="https://github.com/BorobhaiRion/Webtech-Group-4">View on GitHub</a>
+      </article>
+      <article class="card" data-c="desktop">
+        <h3>Blood Bank Management System</h3><div class="tag">Academic project</div>
+        <p>Desktop app with login and modules for donors, recipients and blood inventory. CRUD, search and text-file storage using Java File I/O.</p>
+        <div class="stack">Java · Swing · OOP · File I/O</div>
+        <a href="https://github.com/Asfaq5459/Blood-Bank-Project-Java">View on GitHub</a>
+      </article>
+      <article class="card" data-c="desktop">
+        <h3>Car Showroom Management</h3><div class="tag">Academic project</div>
+        <p>Role-based desktop app for Admin, Staff and Customer users. Inventory, customers, staff, bookings and sales on SQL Server.</p>
+        <div class="stack">C# · Windows Forms · SQL Server</div>
+        <a href="https://github.com/Asfaq5459/Car-Showroom-Management-Csharp">View on GitHub</a>
+      </article>
+      <article class="card" data-c="graphics">
+        <h3>Idrakpur Fort</h3><div class="tag">Interactive graphics scene</div>
+        <p>A 2D fort scene with day and night modes, animated clouds, rain, a car and a boat, lighting and keyboard controls. Background audio through the Windows PlaySound API.</p>
+        <div class="stack">C++ · OpenGL · GLUT</div>
+        <a href="https://github.com/Asfaq5459/OpenGL-Idrakpur-Fort-">View on GitHub</a>
+      </article>
+      <article class="card" data-c="graphics">
+        <h3>ARTX</h3><div class="tag">Artwork buy, sell &amp; auction platform</div>
+        <p>Marketplace interfaces, system architecture and use case, class, activity and sequence diagrams. Figma wireframes and prototypes, built with Agile Scrum.</p>
+        <div class="stack">Figma · Trello · Git</div>
+        <a href="https://github.com/Asfaq5459/Software-Project">View on GitHub</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience">
+  <div class="wrap">
+    <h2 class="rv">Experience</h2>
+    <div class="row rv" style="margin-top:24px">
+      <div class="when">Faculty-supervised</div>
+      <div><h3>Undergraduate Researcher</h3><p>Research in machine learning, deep learning, explainable AI and data-driven prediction under faculty supervision. I build and evaluate models and help prepare the manuscripts.</p></div>
+    </div>
+    <div class="row rv">
+      <div class="when">2023 – Present</div>
+      <div><h3>Private Tutor</h3><p>Science and Mathematics for Class 8; English, ICT, Physics, Chemistry and Mathematics for HSC. Concepts, problem-solving and exam preparation, shaped around each student's needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills">
+  <div class="wrap">
+    <h2 class="rv">Skills</h2>
+    <div style="margin-top:24px" class="rv">
+      <div class="skillgroup"><h3>Programming</h3><div class="tags"><span>C</span><span>C++</span><span>Java</span><span>C#</span><span>Python</span><span>JavaScript</span><span>PHP</span><span>R</span><span>SQL</span><span> Linux Shell Scripting</span></div></div>
+      <div class="skillgroup"><h3>Web</h3><div class="tags"><span>HTML/CSS</span><span>AJAX</span><span>React (learning)</span></div></div>
+      <div class="skillgroup"><h3>Frameworks &amp; libraries</h3><div class="tags"><span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>Scikit-learn</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Windows Forms</span><span>Java Swing</span><span>OpenGL</span><span>FreeGLUT</span></div></div>
+      <div class="skillgroup"><h3>Databases</h3><div class="tags"><span>MySQL</span><span>Microsoft SQL Server</span><span>Oracle</span></div></div>
+      <div class="skillgroup"><h3>Research</h3><div class="tags"><span>Machine learning</span><span>Deep learning</span><span>Explainable AI</span><span>Ensemble learning</span><span>Feature engineering</span><span>Data preprocessing</span><span>Image processing</span><span>Statistical analysis</span><span>Data visualization</span><span>Model evaluation</span><span>Hyperparameter tuning</span></div></div>
+      <div class="skillgroup"><h3>Tools &amp; platforms</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Visual Studio</span><span>Jupyter</span><span>Google Colab</span><span>Kaggle</span><span>Overleaf</span><span>Selenium (learning)</span><span>Figma</span><span>Canva</span><span>Trello</span><span>MATLAB</span><span>Proteus</span><span>Tinkercad</span><span>XAMPP</span><span>Apache</span><span>Render</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section id="education">
+  <div class="wrap">
+    <h2 class="rv">Education</h2>
+    <div class="row rv" style="margin-top:24px">
+      <div class="when">2023 – Present</div>
+      <div><h3>B.Sc. in Computer Science &amp; Engineering <small style="font-weight:400;color:var(--muted)">(Major in Information Systems)</small></h3><p><a href="https://www.aiub.edu/">American International University-Bangladesh</a> · CGPA 3.69 / 4.00</p></div>
+    </div>
+    <div class="row rv">
+      <div class="when">2019 – 2021</div>
+      <div><h3>HSC, Science</h3><p><a href="https://csbgmc.edu.bd/">Cumilla Shikkha Board Govt. Model College</a> · GPA 5.00 / 5.00</p></div>
+    </div>
+    <div class="row rv">
+      <div class="when">2019</div>
+      <div><h3>SSC, Science</h3><p><a href="http://www.czs.edu.bd/">Comilla Zilla School</a> · GPA 5.00 / 5.00</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== HONORS, AWARDS & ACTIVITIES ===== -->
+<section id="honors">
+  <div class="wrap">
+    <h2 class="rv">Honors, Awards & Activities</h2>
+    <p class="sub rv">Achievements, recognitions and extracurricular activities.</p>
+
+    <div class="achievement-list rv">
+
+      <!-- 1. Poster Competition -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Top 30 Selected Poster Presenter</b>
+            <p>Interdisciplinary Research Poster Competition 2026 · AIUB R&D Club · November 26, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Top 30 placed in Poster Competition.jpg" alt="Poster Competition Certificate">
+          <p>Certificate of Recognition</p>
+        </div>
+      </details>
+
+      <!-- 2. Biology Olympiad -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>1st Place – Biology Olympiad 2019</b>
+            <p>Retina · Awarded a tablet, voucher and certificate</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Biology Olympiad - 1st Place.jpg" alt="Biology Olympiad Certificate">
+        </div>
+      </details>
+
+      <!-- 3. Hamd/Naat -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>1st Place – Hamd/Naat Competition (2014)</b>
+            <p>Annual Milad Mahfil · Comilla Zilla School</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Hamd-Naat Competition(1st Place).jpg" alt="Hamd Naat Competition Certificate">
+        </div>
+      </details>
+
+      <!-- 4. Extempore Speech -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>3rd Place – Extempore Speech (2014)</b>
+            <p>Annual Milad Mahfil · Comilla Zilla School</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Extempore Speech — 3rd Place.jpg" alt="Extempore Speech Certificate">
+        </div>
+      </details>
+
+      <!-- 5. Scholarship -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Merit-Based Scholarship (2011)</b>
+            <p>Bangladesh Kindergarten Association</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Bangladesh Kindergarten Association Scholarship.jpg" alt="Merit Scholarship Certificate">
+        </div>
+      </details>
+
+      <!-- 6. Discovering Bangladesh Through Posters -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Discovering Bangladesh Through the Lens of Posters</b>
+            <p>AIUB Social Science</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\AIUB Social Science Poster Competition.jpg" alt="Discovering Bangladesh Poster Certificate">
+        </div>
+      </details>
+
+      <!-- 7. Science Festival -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Participant – Science Festival 2018</b>
+            <p>Comilla University Science Club</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Science Festival — 2018.jpg" alt="Science Festival Certificate">
+        </div>
+      </details>
+
+      <!-- 8. National English Olympiad -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Participant – National English Olympiad 2018</b>
+            <p>Chittagong Division</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\National English Olympiad — 2018.jpg" alt="National English Olympiad Certificate">
+        </div>
+      </details>
+
+      <!-- 9. CEH Webinar -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Certificate of Recognition – CEH Webinar</b>
+            <p>Certified Ethical Hacker Webinar · Cyberlog Limited</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Certified Ethical Hacker Webinar_page-0001.jpg" alt="CEH Webinar Certificate">
+        </div>
+      </details>
+
+      <!-- 10. Research and Publication Seminar -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Research, Publication, International Collaboration and Higher Studies in Advanced Materials and Energy Technology</b>
+            <p>AIUB R&D Club · Seminar · July 12, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Materials and Energy Technology Seminar.jpg" alt="Research and Publication Seminar Certificate">
+        </div>
+      </details>
+
+      <!-- 11. AI Systems Seminar -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Trust, Transparency, and Optimization: Rethinking AI Systems for Real-World Adoption</b>
+            <p>AIUB R&D Club · Seminar · April 30, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Rethinking AI Systems for Real-World Seminar.jpg" alt="AI Systems Seminar Certificate">
+        </div>
+      </details>
+
+      <!-- 12. Computing at Molecular Scale -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Computing at the Molecular Scale: Integrating AI, Engineering and Chemistry at Cure</b>
+            <p>AIMD, AIUB · July 30, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Computing at the Molecular Scale Seminar.jpg" alt="Computing at Molecular Scale Certificate">
+        </div>
+      </details>
+
+    </div>
+
+    <!-- LANGUAGES -->
+    <div class="languages rv">
+      <h3>Languages</h3>
+      <p>Bangla <span>Native</span></p>
+      <p>English <span>Intermediate</span></p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== ADDITIONAL LEARNING ===== -->
+<section id="additional-learning">
+  <div class="wrap">
+    <h2 class="rv">Additional Learning</h2>
+    <p class="sub rv">Courses completed and additional skills developed through self-learning.</p>
+
+    <div class="achievement-list rv">
+
+      <!-- 1. Public Speaking -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Elevate Your Public Speaking</b>
+            <p>Certificate of Completion · Bohubrihi · August 22, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Public_Speaking_course certificate_page-0001.jpg"
+               alt="Elevate Your Public Speaking Certificate">
+          <p>Issued by Bohubrihi (Shikho Technologies Bangladesh Ltd.)</p>
+        </div>
+      </details>
+
+      <!-- 2. PowerPoint -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>PowerPoint Fundamentals</b>
+            <p>Certificate of Completion · Bohubrihi · August 24, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\PowerPoint fundamental Certificate_page-0001.jpg"
+               alt="PowerPoint Fundamentals Certificate">
+          <p>Issued by Bohubrihi (Shikho Technologies Bangladesh Ltd.)</p>
+        </div>
+      </details>
+
+      <!-- 3. Python Programming -->
+      <details class="achievement">
+        <summary>
+          <div>
+            <b>Introduction to Python Programming</b>
+            <p>Certificate of Completion · Bohubrihi · October 10, 2026</p>
+          </div>
+          <span class="view-label">View Certificate ↗</span>
+        </summary>
+        <div class="certificate">
+          <img src="certificates\Python_Course_certificate _page-0001.jpg"
+               alt="Introduction to Python Programming Certificate">
+          <p>Issued by Bohubrihi (Shikho Technologies Bangladesh Ltd.)</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="wrap">
+    <h2 class="rv">Contact</h2>
+    <div class="contact-links rv">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=asfaqfahad@gmail.com" target="_blank">Email</a>
+  <span>·</span>
+  <a href="tel:+8801316514440">+880 1316-514440</a>
+  <span>·</span>
+  <a href="https://www.linkedin.com/in/asfaq-ahmed-b556583a4">LinkedIn</a>
+  <span>·</span>
+  <a href="https://github.com/Asfaq5459">GitHub</a>
+  <span>·</span>
+  <a href="https://scholar.google.com/citations?user=NKxFKF4AAAAJ&hl=en">Google Scholar</a>
+  <span>·</span>
+  <a href="https://www.researchgate.net/profile/Asfaq-Ahmed">ResearchGate</a>
+  </div>
+</div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Asfaq Ahmed · Kuril, Dhaka</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
