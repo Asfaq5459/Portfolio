@@ -336,3 +336,55 @@ footer{margin-top:90px;border-top:1px solid var(--line);padding:24px 0;font-size
     font-size: 13px;
   }
 }
+/* ===== MOBILE NAVIGATION ===== */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--ink);
+  font-size: 27px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+@media (max-width: 768px) {
+
+  .top .wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 2;
+  }
+
+  .theme {
+    order: 3;
+  }
+
+  .top nav {
+    display: none;
+    order: 4;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .top nav.active {
+    display: flex;
+  }
+
+  .top nav a {
+    display: block;
+    width: 100%;
+    padding: 12px 5px;
+  }
+}
