@@ -2,7 +2,7 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  /* typing roles: edit this list */
+  /* typing roles */
   var roles = ['AI / ML researcher','Explainable AI enthusiast','Software developer','CSE student at AIUB'];
   var el = document.getElementById('typed');
   if (reduce) { el.textContent = roles[0]; }
@@ -86,7 +86,7 @@
     root.setAttribute('data-theme', dark ? 'light' : 'dark');
   });
 })();
-// Mobile navigation menu
+/* Mobile navigation menu */
 const menuToggle = document.getElementById("menu-toggle");
 const navMenu = document.getElementById("nav-menu");
 
@@ -98,7 +98,7 @@ menuToggle.addEventListener("click", () => {
   menuToggle.textContent = isOpen ? "✕" : "☰";
 });
 
-// Close menu after clicking a navigation link
+/* Close menu after clicking a navigation link */
 navMenu.querySelectorAll("a").forEach(link => {
   link.addEventListener("click", () => {
     navMenu.classList.remove("active");
